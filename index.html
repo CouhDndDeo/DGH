@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Daggerheart — Карманный помощник · Диванное ДнД</title>
+    <meta name="description" content="Карманный помощник для НРИ Daggerheart от команды Диванное ДнД" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      /* Prevent flash of unstyled content */
+      html { background: #0d0d14; }
+      html[data-theme="light"] { background: #f8f5f0; }
+    </style>
+    <script>
+      // Apply theme immediately to avoid flash
+      try {
+        var t = localStorage.getItem('dh-theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+        document.documentElement.style.background = t === 'light' ? '#f8f5f0' : '#0d0d14';
+      } catch(e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
